@@ -134,11 +134,11 @@ class QLearningAgent:
         print("="*25 + "\n")
 
 
-
+## Main training loop
 
 if __name__ == "__main__":
-    # Q-Learning loop,u
-    agent = QLearningAgent(state_space_size, action_space_size, learning_rate=0.02, discount_factor=0.998, exploration_rate=1.0, exploration_decay=0.995, use_shaped_rewards=True, shaping_function="quadratic", shaped_reward_factor=0.5)
+    # Q-Learning loop
+    agent = QLearningAgent(state_space_size, action_space_size, learning_rate=0.04, discount_factor=0.99, exploration_rate=1.0, exploration_decay=0.9995, use_shaped_rewards=True, shaping_function="linear", shaped_reward_factor=0.2)
     training_episodes = 10000
     episode_rewards = []
     training_history = [] # to store episode number, average reward, and exploration rate for plotting
